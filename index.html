@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Portfolio Ulfi Luthfiani-247006111006</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h2 class="logo">Portofolio</h2>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#about">Tentang Saya</a></li>
+      <li><a href="#projects">Projek</a></li>
+      <li><a href="#skills">Keahlian</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+      <i class="fa-solid fa-bars"></i>
+  </div>
+  </nav>
+
+  <!-- Hero -->
+ <section id="home" class="hero">
+  <div class="hero-content">
+    <h1><span class="typing"></span></h1>
+    <p>Web Developer</p>
+    <p>Membangun website modern yang responsif dan user friendly</p>
+    <a href="#projects" class="btn">Lihat Project</a>
+  </div>
+  <div class="hero-image">
+    <img src="foto/fotoUlfi.jpeg" alt="profile-img" class="profile-img">
+  </div>
+</section>
+
+
+  <!-- About -->
+   <section id="about" class="about">
+  <div class="about__container">
+
+    <!-- FOTO -->
+    <div class="about__image">
+      <img src="foto/fotoUlfi2.jpeg" alt="Ulfi Luthfiani" class="about__perfil">
+    </div>
+
+    <!-- TEXT -->
+    <div class="about__data fade-up">
+      <h2>Tentang Saya</h2>
+      <p class="about__description">
+        Saya adalah seorang Frontend Developer yang berfokus pada pembuatan antarmuka Website
+        yang modern, responsif dan user friendly. Saya memiliki ketertarikan dalam
+        mengubah desain menjadi tampilan yang interaktif menggunakan HTML, CSS dan JavaScript.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Projects -->
+  <section id="projects" class="projects reveal">
+    <h2 class="project-title">Projek</h2>
+
+    <div class="project-container">
+      <div class="card">
+        <img src="foto/fotoProject1.png" alt="Web Portfolio">
+        <h3>Sijasa</h3>
+        <p>Platform layanan jasa berbasis web yang dirancang dengan tampilan modern dan responsif</p>
+      </div>
+
+      <div class="card">
+        <img src="foto/fotoProject2.png" alt="Web Portofolio">
+        <h3>Perhitungan Bahan Baku</h3>
+        <p>Aplikasi berbasis web untuk menghitung konversi bahan baku menjadi produk jadi secara otomatis</p>
+      </div>
+
+      <div class="card">
+        <img src="foto/fotoProject3.jpg" alt="Web Portfolio">
+        <h3>Sistem Login</h3>
+        <p>Sistem autentikasi pengguna dengan fitur login dan register menggunakan PHP dan database</p>
+      </div>
+
+      <div class="card">
+        <img src="foto/fotoProject4.png" alt="Web Portfolio">
+        <h3>Website Pembelajaran</h3>
+        <p>Platform pembelajaran berbasis web yang dirancang  dengan tampilan interaktif dan responsif</p>
+      </div>
+
+      <div class="card">
+        <img src="foto/fotoProject5.png" alt="Web Portofolio">
+        <h3>Sistem Tabungan</h3>
+        <p>Aplikasi berbasis web yang memungkinkan pengguna membuat target, kemudian
+          menabung secara bertahap hingga target tercapai
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skils -->
+   <section id="skills" class="skills reveal">
+    <h2 class="skills-title">Keahlian</h2>
+    
+    <div class="skills-container">
+      <!-- Coding Skills -->
+      <div class="skills-column">
+        
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">UI/UX</span>
+            <span class="skill-percentage" data-percentage="70">0%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="70"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Backend</span>
+            <span class="skill-percentage" data-percentage="75">0%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="75"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-percentage" data-percentage="65">0%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="65"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Python</span>
+            <span class="skill-percentage" data-percentage="75">0%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="75"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+   </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact reveal">
+    <h2 class="contact-title">Kontak </h2>
+    
+    <div class="contact-container">
+      <!-- Contact Form -->
+      <div class="contact-form-wrapper">
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Nama Anda" required>
+          </div>
+
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Email Anda" required>
+          </div>
+
+          <div class="form-group">
+            <textarea id="message" rows="6" placeholder="Pesan Anda" required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">
+            <span>Kirim Pesan</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Social Media -->
+      <div class="contact-info">
+        <h3 class="social-title">Social Media</h3>
+        
+        <a href="https://instagram.com/u.luthfiani" target="_blank" class="social-link">
+          <div class="social-icon">
+            <i class="fab fa-instagram"></i>
+          </div>
+          <span class="social-text">Instagram</span>
+        </a>
+
+        <a href="https://wa.me/6285871332560" target="_blank" class="social-link">
+          <div class="social-icon">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <span class="social-text">WhatsApp</span>
+        </a>
+
+        <a href="https://github.com/UlfiLuthfiani" target="_blank" class="social-link">
+          <div class="social-icon">
+            <i class="fab fa-github"></i>
+          </div>
+          <span class="social-text">GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Ulfi Luthfiani</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
